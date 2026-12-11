@@ -10,9 +10,10 @@ Applying seriously means reading every posting in full, and at a real search vol
 that is impossible by hand. The system does not replace judgement; it applies the same
 judgement to every posting and records why each one was kept or dropped.
 
-In service since 08/2026, one run every 48 hours from a scheduled task, more than 650
-log entries. Last documented run (19.11.2026): 121 postings seen and deduplicated,
-8 kept after a full read, 5 packages (10 PDFs), 0 quality-check failures.
+In service since 08/2026, one run every 48 hours from a scheduled task, more than 830
+log entries. Last documented run (11.12.2026): 3 applications sent (one posting scored
+85, two spontaneous applications), 3 follow-ups, 2 portal forms prepared for a human
+to submit, 6 PDFs, 0 quality-check failures, 0 bounces.
 
 ## How it works
 
@@ -93,7 +94,9 @@ its instructions from a specification file, not from code in this repository.
 
 ## Limitations
 
-- Nothing is sent without human approval.
+- Sending rule set by the author: packages at or above the threshold, and the two
+  spontaneous applications per run, are sent from the author's own mailbox after the
+  agent has checked recipient and attachments on screen. Everything else waits for him.
+- Portal forms are never submitted by the agent; it opens them and a human submits.
 - The score is a heuristic, not a prediction of success.
-- Portals behind a login are not automated: the agent prepares, a human submits.
 - The weights are tuned for one profile and one market and do not transfer as they are.
