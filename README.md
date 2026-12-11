@@ -94,9 +94,11 @@ its instructions from a specification file, not from code in this repository.
 
 ## Limitations
 
-- Sending rule set by the author: packages at or above the threshold, and the two
-  spontaneous applications per run, are sent from the author's own mailbox after the
+- The agent opens application forms and prepares the drafts (CV, cover letter, short
+  motivation, email). The author reviews them, completes the forms and submits them
+  himself. The agent never submits a form, creates an account or ticks a consent box.
+- One exception, set by the author: email applications at or above the threshold, and
+  the two spontaneous applications per run, are sent from his own mailbox after the
   agent has checked recipient and attachments on screen. Everything else waits for him.
-- Portal forms are never submitted by the agent; it opens them and a human submits.
 - The score is a heuristic, not a prediction of success.
 - The weights are tuned for one profile and one market and do not transfer as they are.
