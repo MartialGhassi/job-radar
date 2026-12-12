@@ -227,10 +227,16 @@ letter templates.
   the rejected postings with their reasons, incidents;
 - the updated log, in CSV and XLSX;
 - the PDF packages;
-- email drafts, not sent;
+- email drafts, and the opened application forms with their prepared texts;
 - a notification that the run is finished.
 
 **Guardrails.**
-- Nothing is sent by the agent. A human reviews every draft and sends it.
+- The agent opens application forms and prepares the drafts; a human reviews them,
+  completes the forms and submits them. The agent never submits a form, creates an
+  account, enters credentials or ticks a consent box.
+- Exception set by the owner: email applications at or above the send threshold, and
+  the two spontaneous applications per run, may be sent by the agent from the owner's
+  mailbox, only after recipient, body and attachments have been checked on screen and
+  the posting has been reopened the same day. Delivery is then verified (step 3).
 - Every posting seen in the run appears in the log with its outcome and reason.
 - Applications through portals that require a login are prepared, not submitted.
